@@ -1,0 +1,11 @@
+text,label
+"Pay registration fee to confirm internship",scam
+"Limited slots available apply now",scam
+"Send payment for processing fee",scam
+"You are selected pay immediately",scam
+"Join our internship by paying fee",scam
+"Your interview is scheduled tomorrow",safe
+"Thank you for applying to our company",safe
+"We reviewed your resume successfully",safe
+"Your technical interview is confirmed",safe
+"Meeting link for internship interview",safe
